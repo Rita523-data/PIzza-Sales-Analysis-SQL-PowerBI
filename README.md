@@ -9,7 +9,7 @@ The interactive dashboard helps stakeholders monitor KPIs, identify high-perform
 
 # Interactive Dashboard Link: 
 
-[Click here to View]()
+[Click here to View](https://app.powerbi.com/view?r=eyJrIjoiYmJhM2MyZGUtMWFkMi00ZGU0LWE2YTctMmQ2ZjI0MWYwNDI0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 
 
 # Objectives
